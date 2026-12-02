@@ -117,3 +117,4 @@ Spējas es veidotu izveidojot godot project settingos specializēto keybind, kas
   ```
 
 ### apmērām mezglu arhetektūra
+![attēls ar mezglu arhitekrūru](godot_archetictur_diagram.drawio.png)
