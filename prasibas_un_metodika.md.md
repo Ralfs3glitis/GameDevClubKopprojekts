@@ -115,3 +115,5 @@ Spējas es veidotu izveidojot godot project settingos specializēto keybind, kas
   spēletājs ieguva spēju
   spēlētājs spēle ar jaunu spēju
   ```
+
+### apmērām mezglu arhetektūra
