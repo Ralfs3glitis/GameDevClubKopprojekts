@@ -116,3 +116,5 @@ ja uzpiesta uzlabošanas poga tad
   uzlabot spelētāju speju rādītājus
   atjaunot uzlabošanas iespējas
 ```
+# Mezglu arhitektūra
+![Image](https://github.com/Ralfs3glitis/GameDevClubKopprojekts/blob/Ralfs_Saldnieks/Screenshot-20261202-172353.png?raw=true)
