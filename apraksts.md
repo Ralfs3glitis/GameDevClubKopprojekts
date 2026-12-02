@@ -41,13 +41,17 @@ viens cilvēks
   - Area2D
 - Resursus izmantotu speju variantu un uzlabošanas iespēju definēšanai.
 ```
+ja cooldown beidzies tad
+  izveidot lodi pie speletaja
+  iestatīt ātrumu un damage no speju datiem
+  iestatīt cooldown
 ```
 
 ## Pretiniekus
 - Mezgli
-  - Character2D
+  - CharacterBody2D
   - Sprite2D
-  - Collison2D
+  - CollisonShape2D
   - NavigationAgent2D
 - Resursus neizmantotu
 ```
@@ -60,11 +64,11 @@ savādāk
 
 ## Spēlētāju (ar iespēju mainīt tēlu)
 - Mezgli
-  - Character2D
+  - CharacterBody2D
   - Sprite2D
   - AnimationPlayer
   - AnimationTree
-  - Collison2D
+  - CollisonShape2D
 - Resursus izmantotu lai ielādētu un saglabātu datus
 ```
 ja piespiesta peles poga tad
@@ -85,9 +89,14 @@ ja mainījās vertība tad
 
 ## Pretinieku veidošanos (spawning)
 - Mezgli
+  - timer
   - Pretinieku mezglu
 - Resursus neizmantotu
 ```
+ja timeris beidzies tad
+  izvēlēties nejaušu pozīciju
+  iestatīt pretinieku pozīciju
+  pievienot pretinieku
 ```
 
 ## Pieredzi un jaunu līmeņu iegūšanu
@@ -97,3 +106,13 @@ ja mainījās vertība tad
 ```
 ```
 ## Jaunu spēju atbloķēšanu
+- Mezgli
+  - Control
+  - BoxContainer
+  - Button
+- Izmantotu resursus lai iegūtu uzlabošanas iespējas
+```
+ja uzpiesta uzlabošanas poga tad
+  uzlabot spelētāju speju rādītājus
+  atjaunot uzlabošanas iespējas
+```
